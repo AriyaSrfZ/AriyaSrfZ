@@ -20,7 +20,7 @@ Sleep 350ms
 Enter
 Sleep 1200ms
 
-Type "node status: ariya-sarrafzadeh.ir [NOMINAL]"
+Type "node status: ariya-sarrafzadeh.site [NOMINAL]"
 Sleep 350ms
 Enter
 Sleep 800ms

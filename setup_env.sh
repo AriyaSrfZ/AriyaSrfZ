@@ -10,7 +10,7 @@ whoami() {
     echo -e "\033[38;2;147;154;183m           ███   █████   ███\033[0m   \033[38;2;137;180;250mCORE:\033[0m    ISO 8583 Switches · Distributed ACID Ledgers"
     echo -e "\033[38;2;147;154;183m         ███   ███   ███   ███\033[0m \033[38;2;137;180;250mRAILS:\033[0m   2PC Mutex · SMPP 3.4 Throttling · Paya/Satna"
     echo -e "\033[38;2;147;154;183m           ███   █████   ███\033[0m   \033[38;2;137;180;250mSLA:\033[0m     50K+ TPS · Sub-30ms Failover · 0.00% Drift"
-    echo -e "\033[38;2;147;154;183m             ███       ███\033[0m     \033[38;2;137;180;250mNODE:\033[0m    ariya-sarrafzadeh.ir [NOMINAL 200 OK]"
+    echo -e "\033[38;2;147;154;183m             ███       ███\033[0m     \033[38;2;137;180;250mNODE:\033[0m    ariya-sarrafzadeh.site [NOMINAL 200 OK]"
     echo -e "\033[38;2;147;154;183m               █████████\033[0m"
   else
     command whoami "$@"
@@ -19,7 +19,7 @@ whoami() {
 
 node() {
   if [ "$1" = "status:" ] || [ "$1" = "status" ] || [ "$#" -eq 0 ]; then
-    echo -e "\033[38;2;166;227;161m[ONLINE 200 OK]\033[0m ariya-sarrafzadeh.ir (RTT 12ms · 50K TPS Engine · SSL A+)"
+    echo -e "\033[38;2;166;227;161m[ONLINE 200 OK]\033[0m ariya-sarrafzadeh.site (RTT 12ms · 50K TPS Engine · SSL A+)"
   else
     command node "$@"
   fi

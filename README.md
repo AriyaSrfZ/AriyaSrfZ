@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ariya-sarrafzadeh.ir">
+  <a href="https://ariya-sarrafzadeh.site">
     <img src="./assets/avatar.png" alt="Ariya Sarrafzadeh" width="140" height="140" />
   </a>
 </p>
@@ -62,13 +62,13 @@
 
 | Capability | Proof |
 |---|---|
-| **Payment Switching & ISO 8583** (Dynamic multi-rail routing, sub-30ms automated failover, Paya/Satna clearing) | [portfolio](https://github.com/AriyaSrfZ/portfolio) · [sms-gateway-docs](https://github.com/AriyaSrfZ/sms-gateway-docs) |
-| **Distributed Ledgers & 2PC Mutex** (Double-entry accounting, Redis SETNX locks, idempotency keys, drift elimination) | [link-shortener](https://github.com/AriyaSrfZ/link-shortener) · [portfolio](https://github.com/AriyaSrfZ/portfolio) |
+| **Payment Switching & ISO 8583** (Dynamic multi-rail routing, sub-30ms automated failover, Paya/Satna & Solana POS clearing) | [aegis-payment-switch](https://github.com/AriyaSrfZ/aegis-payment-switch) · [hsk-mandate-settlement](https://github.com/AriyaSrfZ/hsk-mandate-settlement) · [portfolio](https://github.com/AriyaSrfZ/portfolio) |
+| **Distributed Ledgers & 2PC Mutex** (Double-entry accounting, Redis SETNX locks, idempotency keys, drift elimination) | [transaction-reliability-lab](https://github.com/AriyaSrfZ/transaction-reliability-lab) · [aegis-payment-switch](https://github.com/AriyaSrfZ/aegis-payment-switch) · [link-shortener](https://github.com/AriyaSrfZ/link-shortener) |
 | **High-Throughput Telecom Switches** (SMPP 3.4 windowing, queue isolation, carrier trunk failover, live telemetry) | [sms-gateway-monitor](https://github.com/AriyaSrfZ/sms-gateway-monitor) · [sms-gateway-sdks](https://github.com/AriyaSrfZ/sms-gateway-sdks) · [sms-gateway-docs](https://github.com/AriyaSrfZ/sms-gateway-docs) |
 | **Identity, Auth & Zero-Trust Isolation** (RS256 asymmetric JWTs, JWKS public key distribution, tenant-isolated RBAC) | [identity-service](https://github.com/AriyaSrfZ/identity-service) |
-| **Analytical Data Pipelines & Columnar Storage** (DuckDB, PyArrow, Parquet, 94M+ records consolidation) | [data-profiler](https://github.com/AriyaSrfZ/data-profiler) · [data-enrichment](https://github.com/AriyaSrfZ/data-enrichment) |
+| **Analytical Data Pipelines & Columnar Storage** (DuckDB, PyArrow, Parquet, 94M+ records consolidation) | `data-profiler` *(Private)* · `data-enrichment` *(Private)* |
 | **Computer Vision & Document Decoding** (ZBar C engine, PDF multi-page extraction, vector rendering) | [doc-barcode-scanner](https://github.com/AriyaSrfZ/doc-barcode-scanner) |
-| **Autonomous Multi-Agent Orchestration & Modeling** (Multi-harness coordination, financial state machines) | [maverick-agent-os](https://github.com/AriyaSrfZ/maverick-agent-os) · [ai-equity-systems](https://github.com/AriyaSrfZ/ai-equity-systems) · [Heretic](https://github.com/AriyaSrfZ/Heretic) |
+| **Autonomous Multi-Agent Orchestration & Edge** (Multi-harness coordination, smart-glasses HUD, compact engines) | [glance-digest-even-g2](https://github.com/AriyaSrfZ/glance-digest-even-g2) · [tiny-chess-4k](https://github.com/AriyaSrfZ/tiny-chess-4k) · [ai-equity-systems](https://github.com/AriyaSrfZ/ai-equity-systems) · `maverick-agent-os` *(Private)* |
 
 </details>
 
@@ -115,8 +115,8 @@ Lightweight, self-hosted URL shortener with UTM campaign tracking, offline click
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/AriyaSrfZ/data-profiler"><img src="./assets/diagrams/data-pipeline-architecture.svg" alt="Columnar Data Profiler & Query Gateway" width="100%"></a>
-<h3><a href="https://github.com/AriyaSrfZ/data-profiler">data-profiler</a></h3>
+<img src="./assets/diagrams/data-pipeline-architecture.svg" alt="Columnar Data Profiler & Query Gateway" width="100%">
+<h3><code>data-profiler</code> <sub>(Private)</sub></h3>
 Columnar dataset profiling and anomaly detection pipeline consolidating 94M+ records into high-density Parquet datastores with sub-second DuckDB query gateways.
 <br><br>
 <sub>Out-of-core columnar scans · null density scoring · schema drift verification · automated reporting</sub><br>
@@ -135,35 +135,63 @@ Dual-engine service for scanning, localizing, and decoding barcodes from picture
 
 ---
 
-## More Systems & Microservices
+## Recent & Specialized Systems
 
 <table>
+<tr>
+<td width="33%" valign="top">
+<b><a href="https://github.com/AriyaSrfZ/aegis-payment-switch">aegis-payment-switch</a></b><br>
+<sub>High-concurrency Solana POS & e-commerce payment switch with double-entry accounting and Redis idempotency.</sub>
+</td>
+<td width="33%" valign="top">
+<b><a href="https://github.com/AriyaSrfZ/hsk-mandate-settlement">hsk-mandate-settlement</a></b><br>
+<sub>Agent-to-agent (A2A) payment mandate & fail-closed settlement engine (HSK Chain Horizon Track 2).</sub>
+</td>
+<td width="33%" valign="top">
+<b><a href="https://github.com/AriyaSrfZ/transaction-reliability-lab">transaction-reliability-lab</a></b><br>
+<sub>Zero-dependency laboratory demonstrating four common payment & transaction failure modes and their fixes.</sub>
+</td>
+</tr>
 <tr>
 <td width="33%" valign="top">
 <b><a href="https://github.com/AriyaSrfZ/sms-gateway-sdks">sms-gateway-sdks</a></b><br>
 <sub>Idiomatic client SDKs across 10 programming languages for telecommunication gateways.</sub>
 </td>
 <td width="33%" valign="top">
-<b><a href="https://github.com/AriyaSrfZ/data-enrichment">data-enrichment</a></b><br>
-<sub>High-performance columnar enrichment pipeline and querying gateway on DuckDB and FastAPI.</sub>
-</td>
-<td width="33%" valign="top">
-<b><a href="https://github.com/AriyaSrfZ/maverick-agent-os">maverick-agent-os</a></b><br>
-<sub>Autonomous multi-harness agent orchestration framework connecting browser automation and session state.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<b><a href="https://github.com/AriyaSrfZ/wordpress-sms-gateway">wordpress-sms-gateway</a></b><br>
-<sub>WordPress plugin integrating unified SMS gateway transport drivers into WP SMS and WooCommerce.</sub>
-</td>
-<td width="33%" valign="top">
 <b><a href="https://github.com/AriyaSrfZ/sms-gateway-docs">sms-gateway-docs</a></b><br>
 <sub>OpenAPI specifications, payload schemas, and Postman workspaces for enterprise messaging web services.</sub>
 </td>
 <td width="33%" valign="top">
-<b><a href="https://github.com/AriyaSrfZ/ai-equity-systems">ai-equity-systems</a></b><br>
-<sub>Autonomous multi-agent execution pipelines for quantitative financial models and state verification.</sub>
+<b><a href="https://github.com/AriyaSrfZ/wordpress-sms-gateway">wordpress-sms-gateway</a></b><br>
+<sub>WordPress plugin integrating unified SMS gateway transport drivers into WP SMS and WooCommerce.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<b><a href="https://github.com/AriyaSrfZ/glance-digest-even-g2">glance-digest-even-g2</a></b><br>
+<sub>Glanceable Telegram channel digest for Even Realities G2 smart glasses (Even Hub SDK).</sub>
+</td>
+<td width="33%" valign="top">
+<b><a href="https://github.com/AriyaSrfZ/tiny-chess-4k">tiny-chess-4k</a></b><br>
+<sub>4 KB Python chess engine with alpha-beta search, transposition table, null-move pruning & killer moves.</sub>
+</td>
+<td width="33%" valign="top">
+<b><a href="https://github.com/AriyaSrfZ/solana-validator-scheduler-telemetry">solana-validator-scheduler-telemetry</a></b><br>
+<sub>Solana mainnet validator transaction ordering telemetry, Jito bundle analysis & scheduler benchmarks.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<b><code>data-enrichment</code> <sub>(Private)</sub></b><br>
+<sub>High-performance columnar enrichment pipeline and querying gateway on DuckDB and FastAPI.</sub>
+</td>
+<td width="33%" valign="top">
+<b><code>maverick-agent-os</code> <sub>(Private)</sub></b><br>
+<sub>Autonomous multi-harness agent orchestration framework connecting browser automation and session state.</sub>
+</td>
+<td width="33%" valign="top">
+<b><code>sovereign-mesh-core</code> <sub>(Private)</sub></b><br>
+<sub>Multi-hop encrypted mesh transport, carrier SLA telemetry, and automated edge failover orchestration.</sub>
 </td>
 </tr>
 </table>
@@ -194,6 +222,6 @@ Experimenting with browser-based WebGL/WebGPU physics engines, spatial rendering
 ---
 
 ### Engineering & Contact Links
-- 🌐 **Production Blueprint**: [ariya-sarrafzadeh.ir](https://ariya-sarrafzadeh.ir/)
+- 🌐 **Production Blueprint**: [ariya-sarrafzadeh.site](https://ariya-sarrafzadeh.site/)
 - 💼 **LinkedIn**: [linkedin.com/in/ariya-sarrafzadeh](https://linkedin.com/in/ariya-sarrafzadeh)
 - 📬 **Direct Contact**: [ariasg2002@gmail.com](mailto:ariasg2002@gmail.com)
