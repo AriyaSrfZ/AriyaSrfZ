@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A0C,100:0EA5E9&height=180&section=header&text=Ariya%20Sarrafzadeh&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Systems%20Architect%20%C2%B7%20High-Throughput%20Infrastructure%20%C2%B7%20Fintech%20Switches&descAlignY=58&descSize=16" alt="Ariya Sarrafzadeh, Systems Architect & Infrastructure Engineer" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090A0C,100:0EA5E9&height=180&section=header&text=Ariya%20Sarrafzadeh&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Technical%20Product%20Manager%20%C2%B7%20Systems%20Architect%20%C2%B7%20Fintech%20%26%20Telecom&descAlignY=58&descSize=16" alt="Ariya Sarrafzadeh, Technical Product Manager & Systems Architect" width="100%">
 </p>
 
 <p align="center">
@@ -9,8 +9,9 @@
 </p>
 
 <p align="center">
-  <b>I engineer zero-financial-drift state machines, sub-30ms switching rails, and high-throughput telecom switches.</b><br>
-  Distributed ACID ledgers · ISO 8583 payment switches · SMPP 3.4 telecom windowing · Sub-15ms fraud telemetry
+  <b>Technical Product Manager &amp; Systems Architect — shipping zero-financial-drift state machines, sub-30ms switching rails, and high-throughput telecom switches.</b><br>
+  Technical Roadmaps &amp; SLA Governance · Distributed ACID Ledgers · ISO 8583 / ISO 20022 Payment Rails · SMPP 3.4 Telecom Windowing<br>
+  <a href="https://ariya-sarrafzadeh.site/">Portfolio &amp; Blueprints</a> · <a href="http://109.120.131.224:8088/store/">Production Kits Store (16 Kits)</a>
 </p>
 
 <p align="center">
@@ -222,6 +223,7 @@ Experimenting with browser-based WebGL/WebGPU physics engines, spatial rendering
 ---
 
 ### Engineering & Contact Links
-- 🌐 **Production Blueprint**: [ariya-sarrafzadeh.site](https://ariya-sarrafzadeh.site/)
+- 🌐 **Portfolio & Architecture Blueprints**: [ariya-sarrafzadeh.site](https://ariya-sarrafzadeh.site/)
+- 🛒 **Production Kits & Boilerplates Store (16 Kits, Base USDC)**: [Direct Store](http://109.120.131.224:8088/store/) · [Site Mirror](https://ariya-sarrafzadeh.site/store/)
 - 💼 **LinkedIn**: [linkedin.com/in/ariya-sarrafzadeh](https://linkedin.com/in/ariya-sarrafzadeh)
 - 📬 **Direct Contact**: [ariasg2002@gmail.com](mailto:ariasg2002@gmail.com)
